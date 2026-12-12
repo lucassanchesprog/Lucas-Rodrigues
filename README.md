@@ -12,11 +12,21 @@ Estou em busca de **estágio ou vaga júnior** em tecnologia.
 
 ## 👨‍💻 Sobre mim
 
-- 🎓 Cursando Sistemas de Informação (5º semestre).
-- 📊 Tive uma experiência de estágio em **análise de dados**, trabalhando com relatórios, apoio às análises, testes e validações, usando SPSS, Excel e Power BI.
-- 💻 Estou aprendendo **lógica de programação** com JavaScript. Depois vou para **Java** e **Python**.
-- ☁️ Mais para frente quero estudar **AWS**.
-- 💪 Trabalho desde os 14 anos e aprendo fazendo: estudava as ferramentas em casa depois do expediente.
+- 🎓 Cursando Sistemas de Informação (5º semestre)
+- 🎯 Objetivo: ser desenvolvedor **Java back-end**
+- 💻 Praticando lógica de programação com JavaScript, depois Java e Python
+- ☁️ No futuro: AWS
+
+
+---
+
+## 💼 Experiência
+
+**Estágio em Análise de Dados** · Instituto Informa de Pesquisa e Consultoria · Set/2026 – Nov/2026
+
+- Programação de bancos de dados e criação de relatórios.
+- Apoio às análises, testes e validações dos dados.
+- Ferramentas: SPSS, Excel e Power BI.
 
 ---
 
@@ -25,6 +35,7 @@ Estou em busca de **estágio ou vaga júnior** em tecnologia.
 | Projeto | O que faz | O que eu fiz |
 |---|---|---|
 | [**Garagem**](https://github.com/lucassanchesprog/garagem) · [Testar online](https://lucassanchesprog.github.io/garagem/) | Faz duas perguntas ao usuário e recomenda o carro ideal (Mustang, Civic Si, Corolla ou Onix) | **Toda a lógica em JavaScript**: entrada de dados, variáveis, condicionais `if / else if / else` e operador `&&`. A interface em HTML e CSS foi feita com auxílio de IA, porque meu foco é back-end |
+
 > Novos projetos entram aqui conforme eu for evoluindo.
 
 ---
@@ -54,4 +65,3 @@ Estou em busca de **estágio ou vaga júnior** em tecnologia.
 ## 📫 Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/lucasrodriguesti/)
-
