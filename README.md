@@ -24,8 +24,7 @@ Estou em busca de **estágio ou vaga júnior** em tecnologia.
 
 | Projeto | O que faz | O que eu fiz |
 |---|---|---|
-| [**Garagem**](https://github.com/SEU-USUARIO/garagem) | Faz duas perguntas ao usuário e recomenda o carro ideal (Mustang, Civic Si, Corolla ou Onix) | **Toda a lógica em JavaScript**: entrada de dados, variáveis, condicionais `if / else if / else` e operador `&&`. A interface em HTML e CSS foi feita com auxílio de IA, porque meu foco é back-end |
-
+| [**Garagem**](https://github.com/lucassanchesprog/garagem) · [Testar online](https://lucassanchesprog.github.io/garagem/) | Faz duas perguntas ao usuário e recomenda o carro ideal (Mustang, Civic Si, Corolla ou Onix) | **Toda a lógica em JavaScript**: entrada de dados, variáveis, condicionais `if / else if / else` e operador `&&`. A interface em HTML e CSS foi feita com auxílio de IA, porque meu foco é back-end |
 > Novos projetos entram aqui conforme eu for evoluindo.
 
 ---
